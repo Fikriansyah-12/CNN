@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MacOS files
+.DS_Store
+
+# Virtual env
+venv311/
+venv/
+env/
+.venv/
+
+# Models (kalo isinya berat)
+models/
+*.h5
+*.hdf5
+*.ckpt
+
+# Dataset besar
+data/train/
+data/val/
+
+# Log files
+*.log
